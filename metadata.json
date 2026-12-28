@@ -1,0 +1,6 @@
+{
+  "name": "Solstice Coast",
+  "description": "A seamless 3D open-world sandbox featuring procedural Perlin terrain, spline roads, 2-bone IK locomotion, splat mapping, custom ocean water, Poisson scattering, wind shaders, volumetric clouds, atmospheric scattering, and chunk streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
